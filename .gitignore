@@ -35,3 +35,11 @@
 *.exe
 *.out
 *.app
+# Advent of Code puzzle inputs (the creator asks that inputs not be shared)
+input
+input*.txt
+input*.json
+
+# Python
+__pycache__/
+*.pyc

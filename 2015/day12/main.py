@@ -28,7 +28,7 @@ def generative_breadth_first_search(structure: dict, filtered_value=None):
 
 
 if __name__ == "__main__":
-    with open("2015/12/input.json") as input_file:
+    with open("2015/day12/input.json") as input_file:
         input = json.load(input_file)
 
         g = generative_breadth_first_search(input)
@@ -39,7 +39,7 @@ if __name__ == "__main__":
 
         print(f"Part one: {sum}")
 
-    with open("2015/12/input.json") as input_file:
+    with open("2015/day12/input.json") as input_file:
         input = json.load(input_file)
 
         g = generative_breadth_first_search(input, filtered_value="red")
